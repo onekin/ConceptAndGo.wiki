@@ -108,8 +108,6 @@ After capturing the map elements that are relevant for the student, the student 
 
 The concept map is exported in a folder that is automatically generated in the CmapCloud home folder with the name of the concept map and its version. The folder contains the file that represents the concept map and the web annotation resources (URLs) that are referenced within the concept map.
 
-![Screenshot 2022-09-05 at 16 45 22](https://user-images.githubusercontent.com/31988855/188475173-de28140d-7144-4ba0-9f75-e6750fcf1a75.png)
-
 Concept&Go  turns the CmapTools canvas into an index of the student's bibliography. This use of concept maps as navigational tools to existing material is reported in the literature. Click on a resource to go back to the reading material, specifically, at the point where the excerpt is placed. Notice 'Lack of tools' at the bottom of the highlighter.
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212887674-2f14d456-c812-42d4-a178-26d915d3bde3.png)
