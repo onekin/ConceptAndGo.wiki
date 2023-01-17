@@ -114,26 +114,6 @@ Concept&Go  turns the CmapTools canvas into an index of the student's bibliograp
 
 ![Screenshot 2022-09-05 at 16 43 39](https://user-images.githubusercontent.com/31988855/212887674-2f14d456-c812-42d4-a178-26d915d3bde3.png)
 
-A concept map assessment is composed of two parts: (a) a concept mapping task, and (b) concept map evaluation. The concept mapping task is defined by those procedures that result in the construction of a concept map representing a student's knowledge. When Concept&Go web browser extension is activated, this tool extends and tailors the web browser interface with the aim of providing additional functionality over the reading resource that must be read by the student.
-Concept&Go is designed for following the Concept Map Construction Method defined by Novak & Gowin. As it is stated in the construction process, the first step is to define the focus question or topic of the new concept map.
-
-If it is the first time that you use Concept&Go, automatically the tool will ask you about the name of the new concept map when you activate it in a browser tab. On the other hand, if you have already used Concept&Go, you can create a new concept map clicking in the arrow displayed next to the concept map name and selecting the option of “Create concept map”.
-
-![Screenshot 2022-09-05 at 16 43 55](https://user-images.githubusercontent.com/31988855/188474856-00ad4891-353f-4066-a1c3-1cf7fe1ecbb4.png)
-
-Figure. UI for establishing the focus question & the Sidebar after creating the concept map's codebook.
-
-Once the topic is defined, the topic concept is established as the root node of the concept map and it will be displayed as a button in the sidebar that will appear on the right side of the web browser. This sidebar contains the concepts in the form of buttons and also the required tools for elaborating the concept map: a button for creating concepts and another for creating relationships.
-
-
-
-The next step is to identify and list the most important concepts. When the student identifies a new possible concept during the reading process, he/she has to select the concept in the document she/he reads to understand the problem domain and click the create new concept button. Once the concept is created, an annotation is created over the selected text and also a new button is added in the sidebar in order to annotate more evidence of the concept.
-
-![Screenshot 2022-09-05 at 16 44 44](https://user-images.githubusercontent.com/31988855/188475029-61f87ddb-84e1-4808-9bd9-d0f026528ef6.png)
-Figure. Resources exported from Concept&Go to Cmap Cloud & Depicted Concept map.
-
-The concept mapping task is finished with the revision of the concept map, it consists of reorganizing the map elements and reviewing the map content before sharing it with the instructor or teacher.
- 
 **Go back to the annotation space**
  
 By supporting annotations as URLs rather than mere text, it is possible to navigate back to the reading material.  The next figure shows the case for ‘organisms’. Concepts are now displayed together with their annotation counterparts. Click on the annotation icon (), for opening the annotations in subsequent browser tabs  (see Fig. 2.3). Students can then go back to the reading sources where the annotation appears, check back their annotations, update as appropriate, and when convenient, move back to see the whole picture again in CmapCloud.
