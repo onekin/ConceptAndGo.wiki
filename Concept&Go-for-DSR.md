@@ -27,7 +27,7 @@ Then, you can unzip the package and install it in the browser extension page:You
 
 ![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212916333-46254080-32e0-49e8-91dc-cac92f01eb68.png)
 
-**SETTING UP CONCEPT&GO**
+# Setting up Concept&Go
 
 **Access to local files**
 
