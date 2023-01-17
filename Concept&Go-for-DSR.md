@@ -118,7 +118,7 @@ Concept&Go  turns the CmapTools canvas into an index of the student's bibliograp
  
 By supporting annotations as URLs rather than mere text, it is possible to navigate back to the reading material.  The next figure shows the case for ‘organisms’. Concepts are now displayed together with their annotation counterparts. Click on the annotation icon (), for opening the annotations in subsequent browser tabs  (see Fig. 2.3). Students can then go back to the reading sources where the annotation appears, check back their annotations, update as appropriate, and when convenient, move back to see the whole picture again in CmapCloud.
 
-![Screenshot 2022-09-05 at 16 45 35](https://user-images.githubusercontent.com/31988855/188475243-69749dad-db0c-4b8a-b8b2-7b962a63cdd0.png)
+![Screenshot 2022-09-05 at 16 45 35](https://user-images.githubusercontent.com/31988855/212919096-25e6ea39-fe60-4eb6-b81c-4f3a09497993.png)
 
 
  
