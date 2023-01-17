@@ -13,9 +13,19 @@ Concept&Go is a web annotation tool aimed at concept mapping. A concept map is a
 
 # How to install it
 
-The first step to start using Concept&Go is to install it from the Chrome Web Store. You can search the web extension by its name in the Chrome Web Store or access it from this link: https://chrome.google.com/webstore/detail/conceptgo/oacbaceaekfkgeegdfknnhnjdghaokpa?hl=es
+The first step to start using Concept&Go is to install it from the GitHub repository. You can access the source code in the following link: https://github.com/onekin/ConceptAndGo-DSR
 
-![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/188472732-8b3e1d59-28cf-4555-a8ff-4c646d5336de.png)
+You can download the last version of the tool from the available releases:
+
+![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212912078-150f7d99-a885-450e-9ae7-508a096a816.png)
+
+You can download the zip package from the list of available resources:
+
+![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212914936-0a19aa49-2784-47b1-b9b8-3c4a637866c4.png)
+
+Then, you can unzip the package and install it in the browser extension page:You can download the zip package from the list of available resources:
+
+![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212916333-46254080-32e0-49e8-91dc-cac92f01eb68.png)
 
 **SETTING UP CONCEPT&GO**
 
