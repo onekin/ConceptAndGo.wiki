@@ -17,11 +17,11 @@ The first step to start using Concept&Go is to install it from the GitHub reposi
 
 You can download the last version of the tool from the available releases:
 
-![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212912078-150f7d99-a885-450e-9ae7-508a096a816.png)
+![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212914936-0a19aa49-2784-47b1-b9b8-3c4a637866c4.png)
 
 You can download the zip package from the list of available resources:
 
-![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212914936-0a19aa49-2784-47b1-b9b8-3c4a637866c4.png)
+![Screenshot 2022-09-05 at 16 21 49](https://user-images.githubusercontent.com/31988855/212916638-fc3140af-4130-4e7b-bf7e-c241a564930d.png)
 
 Then, you can unzip the package and install it in the browser extension page:You can download the zip package from the list of available resources:
 
